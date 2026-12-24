@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1255" viewBox="0 0 1800 1255" role="img" aria-labelledby="title desc"><title id="title">Hello Works Consultants — proposed enterprise architecture</title><desc id="desc">Landscape architecture diagram of Indian and international client and candidate acquisition, n8n, OPA compliance, ATS and business services, shared data, AI and infrastructure, storage and backup, and development release gates.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs><rect width="1800" height="1255" fill="#f5f8fb"/>
+<rect x="30" y="23" width="66" height="66" rx="13" fill="#183657" stroke="#183657" stroke-width="0"/>
+<text x="63" y="66" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">HW</text>
+<text x="111" y="51" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="700" fill="#183657" text-anchor="start">HELLO WORKS CONSULTANTS</text>
+<text x="112" y="78" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#53697b" text-anchor="start">Enterprise recruitment &amp; business automation architecture</text>
+<rect x="1312" y="29" width="218" height="27" rx="13" fill="#e4edf5" stroke="none" stroke-width="0"/>
+<text x="1421.0" y="48" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#183657" text-anchor="middle">PROPOSED DESIGN</text>
+<rect x="1540" y="29" width="230" height="27" rx="13" fill="#e4f3f0" stroke="none" stroke-width="0"/>
+<text x="1655.0" y="48" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#167a80" text-anchor="middle">SELF-HOSTED FIRST</text>
+<text x="1770" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="end">Domestic &amp; international markets · 24 Dec 2026</text>
+<path d="M30 99 H1770" fill="none" stroke="#c8d6e0" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="118" width="282" height="680" rx="11" fill="#ffffff" stroke="#c8d6e0" stroke-width="1.2"/>
+<path d="M41 118 H301 Q312 118 312 129 V155 H30 V129 Q30 118 41 118Z" fill="#183657"/>
+<text x="44" y="143" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">USERS &amp; SOURCES</text>
+<rect x="44" y="169" width="254" height="81" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="45" y="170" width="4" height="79" rx="2" fill="#2868a0" stroke="#2868a0" stroke-width="0"/>
+<text x="57" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Employers &amp; clients</text>
+<text x="57" y="211" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Employer portal · requirements ·</text>
+<text x="57" y="229" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">feedback</text>
+<rect x="44" y="259" width="254" height="81" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="45" y="260" width="4" height="79" rx="2" fill="#167a80" stroke="#167a80" stroke-width="0"/>
+<text x="57" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Candidates</text>
+<text x="57" y="301" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Registration · resumes · status ·</text>
+<text x="57" y="319" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">preferences</text>
+<rect x="44" y="349" width="254" height="76" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="45" y="350" width="4" height="74" rx="2" fill="#7455a4" stroke="#7455a4" stroke-width="0"/>
+<text x="57" y="370" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Recruiters &amp; management</text>
+<text x="57" y="391" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Operations workspace · finance</text>
+<text x="57" y="409" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">· reporting</text>
+<rect x="44" y="440" width="254" height="122" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="45" y="441" width="4" height="120" rx="2" fill="#2868a0" stroke="#2868a0" stroke-width="0"/>
+<text x="57" y="461" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Approved business</text>
+<text x="57" y="479" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">sources</text>
+<text x="57" y="500" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Company sites · hiring signals ·</text>
+<text x="57" y="518" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">funding &amp; expansion · tenders ·</text>
+<text x="57" y="536" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">permitted contact routes</text>
+<rect x="44" y="573" width="254" height="113" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="45" y="574" width="4" height="111" rx="2" fill="#167a80" stroke="#167a80" stroke-width="0"/>
+<text x="57" y="594" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Approved talent sources</text>
+<text x="57" y="615" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Referrals · campuses · job</text>
+<text x="57" y="633" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">listings · authorised recruitment</text>
+<text x="57" y="651" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">platforms</text>
+<rect x="44" y="697" width="254" height="86" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="45" y="698" width="4" height="84" rx="2" fill="#183657" stroke="#183657" stroke-width="0"/>
+<text x="57" y="718" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Secure access</text>
+<text x="57" y="739" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Caddy · Keycloak · MFA · roles ·</text>
+<text x="57" y="756" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">email, calendar &amp; messaging</text>
+<rect x="330" y="118" width="1090" height="181" rx="11" fill="#ffffff" stroke="#c8d6e0" stroke-width="1.2"/>
+<path d="M341 118 H1409 Q1420 118 1420 129 V155 H330 V129 Q330 118 341 118Z" fill="#a46c19"/>
+<text x="344" y="143" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">COMPLIANCE CONTROL PLANE — EVERY PROTECTED OPERATION</text>
+<rect x="344" y="165" width="258" height="90" rx="7" fill="#fffaf0" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="345" y="166" width="4" height="88" rx="2" fill="#a46c19" stroke="#a46c19" stroke-width="0"/>
+<text x="357" y="186" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Jurisdiction registry</text>
+<text x="357" y="207" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Employment, privacy, licensing,</text>
+<text x="357" y="224" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">retention, residency and transfers</text>
+<rect x="614" y="165" width="258" height="90" rx="7" fill="#fffaf0" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="615" y="166" width="4" height="88" rx="2" fill="#a46c19" stroke="#a46c19" stroke-width="0"/>
+<text x="627" y="186" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Platform &amp; source registry</text>
+<text x="627" y="207" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Terms, approved APIs, access, rate</text>
+<text x="627" y="224" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">limits, policy versions and expiry</text>
+<rect x="884" y="165" width="280" height="90" rx="7" fill="#fffaf0" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="885" y="166" width="4" height="88" rx="2" fill="#a46c19" stroke="#a46c19" stroke-width="0"/>
+<text x="897" y="186" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">OPA + enforcement gateways</text>
+<text x="897" y="207" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Actor, purpose, consent / lawful basis,</text>
+<text x="897" y="224" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">scoped credentials, audit and</text>
+<text x="897" y="241" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">re-evaluation</text>
+<rect x="1176" y="165" width="230" height="90" rx="7" fill="#fffaf0" stroke="#c8d6e0" stroke-width="1.2"/>
+<text x="1187" y="185" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#388461" text-anchor="start">ALLOW</text>
+<text x="1269" y="185" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#243b50" text-anchor="start">Scoped action</text>
+<text x="1187" y="211" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#a46c19" text-anchor="start">REVIEW</text>
+<text x="1269" y="211" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#243b50" text-anchor="start">Human + re-check</text>
+<text x="1187" y="237" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#b44e4e" text-anchor="start">DENY</text>
+<text x="1269" y="237" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#243b50" text-anchor="start">Block &amp; log</text>
+<text x="345" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#a46c19" text-anchor="start">Default deny · unknown or expired policy blocks execution · legal and platform approval required · no direct bypass</text>
+<path d="M875 299 L875 311" fill="none" stroke="#a46c19" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="330" y="314" width="1090" height="69" rx="9" fill="#e6eff8" stroke="#b6cce0" stroke-width="1.2"/>
+<text x="349" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#183657" text-anchor="start">n8n  |  WORKFLOW ORCHESTRATION</text>
+<text x="349" y="364" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#243b50" text-anchor="start">Events · schedules · service calls · human approvals · idempotency · bounded retries · failure queues · execution audit</text>
+<path d="M312 740 H321 V348 H330" fill="none" stroke="#2868a0" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M875 383 V396 H600 V407" fill="none" stroke="#2868a0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M875 396 H1140 V407" fill="none" stroke="#167a80" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="330" y="410" width="538" height="171" rx="11" fill="#ffffff" stroke="#c8d6e0" stroke-width="1.2"/>
+<path d="M341 410 H857 Q868 410 868 421 V447 H330 V421 Q330 410 341 410Z" fill="#2868a0"/>
+<text x="344" y="435" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">CLIENT / DEMAND ACQUISITION</text>
+<rect x="882" y="410" width="538" height="171" rx="11" fill="#ffffff" stroke="#c8d6e0" stroke-width="1.2"/>
+<path d="M893 410 H1409 Q1420 410 1420 421 V447 H882 V421 Q882 410 893 410Z" fill="#167a80"/>
+<text x="896" y="435" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">CANDIDATE / TALENT ACQUISITION</text>
+<rect x="343" y="451" width="162" height="119" rx="7" fill="#f7fafc" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="344" y="452" width="4" height="117" rx="2" fill="#2868a0" stroke="#2868a0" stroke-width="0"/>
+<text x="356" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Discover &amp;</text>
+<text x="356" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">research</text>
+<text x="356" y="511" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">SearXNG · market</text>
+<text x="356" y="528" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">signals · provenance</text>
+<text x="356" y="545" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">· qualification</text>
+<rect x="518" y="451" width="162" height="119" rx="7" fill="#f7fafc" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="519" y="452" width="4" height="117" rx="2" fill="#2868a0" stroke="#2868a0" stroke-width="0"/>
+<text x="531" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Engage clients</text>
+<text x="531" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">EspoCRM · approved</text>
+<text x="531" y="510" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">outreach · meetings</text>
+<text x="531" y="527" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">· proposals</text>
+<rect x="693" y="451" width="162" height="119" rx="7" fill="#f7fafc" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="694" y="452" width="4" height="117" rx="2" fill="#2868a0" stroke="#2868a0" stroke-width="0"/>
+<text x="706" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Demand intake</text>
+<text x="706" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Agreements · job</text>
+<text x="706" y="510" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">roles · skills ·</text>
+<text x="706" y="527" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">location · deadlines</text>
+<rect x="895" y="451" width="162" height="119" rx="7" fill="#f7fafc" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="896" y="452" width="4" height="117" rx="2" fill="#167a80" stroke="#167a80" stroke-width="0"/>
+<text x="908" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Attract &amp;</text>
+<text x="908" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">register</text>
+<text x="908" y="511" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Referrals · portals ·</text>
+<text x="908" y="528" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">authorised platforms</text>
+<text x="908" y="545" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">· privacy notice</text>
+<rect x="1070" y="451" width="162" height="119" rx="7" fill="#f7fafc" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="1071" y="452" width="4" height="117" rx="2" fill="#167a80" stroke="#167a80" stroke-width="0"/>
+<text x="1083" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Onboard &amp;</text>
+<text x="1083" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">parse</text>
+<text x="1083" y="511" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Consent where</text>
+<text x="1083" y="528" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">required · malware</text>
+<text x="1083" y="545" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">check · Tika ·</text>
+<text x="1083" y="562" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">dedupe</text>
+<rect x="1245" y="451" width="162" height="119" rx="7" fill="#f7fafc" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="1246" y="452" width="4" height="117" rx="2" fill="#167a80" stroke="#167a80" stroke-width="0"/>
+<text x="1258" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Build talent</text>
+<text x="1258" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">pool</text>
+<text x="1258" y="511" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Experience · skills ·</text>
+<text x="1258" y="528" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">availability · profile</text>
+<text x="1258" y="545" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">versions</text>
+<path d="M506 510 L516 510" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M681 510 L691 510" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1058 510 L1068 510" fill="none" stroke="#167a80" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1233 510 L1243 510" fill="none" stroke="#167a80" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M600 581 V595 H875 V603" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1140 581 V595 H875" fill="none" stroke="#167a80" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330" y="606" width="1090" height="73" rx="9" fill="#ece8f7" stroke="#c6b7e2" stroke-width="1.2"/>
+<text x="349" y="632" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#7455a4" text-anchor="start">TWO-WAY AI MATCHING</text>
+<text x="349" y="657" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#243b50" text-anchor="start">Jobs → talent  ·  talent → prospective employers  ·  Ollama + pgvector · job-related explanations</text>
+<rect x="1065" y="619" width="338" height="48" rx="7" fill="#fffaf0" stroke="#d4b47f" stroke-width="1.2"/>
+<text x="1078" y="639" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#a46c19" text-anchor="start">HUMAN SHORTLIST REVIEW</text>
+<text x="1078" y="656" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#243b50" text-anchor="start">Bias checks · authorised disclosure</text>
+<path d="M875 679 L875 691" fill="none" stroke="#7455a4" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="330" y="694" width="1090" height="104" rx="9" fill="#edf3fa" stroke="#b6cce0" stroke-width="1.2"/>
+<text x="349" y="719" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#183657" text-anchor="start">DEDICATED ATS  |  Applicant tracking system</text>
+<text x="1401" y="719" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#53697b" text-anchor="end">Selection pending</text>
+<rect x="348" y="738" width="117" height="41" rx="7" fill="#ffffff" stroke="#c6d6e4" stroke-width="1.2"/>
+<text x="406.5" y="763" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#243b50" text-anchor="middle">Shortlist</text>
+<path d="M466 758 L478 758" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="480" y="738" width="117" height="41" rx="7" fill="#ffffff" stroke="#c6d6e4" stroke-width="1.2"/>
+<text x="538.5" y="763" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#243b50" text-anchor="middle">Submit</text>
+<path d="M598 758 L610 758" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="612" y="738" width="117" height="41" rx="7" fill="#ffffff" stroke="#c6d6e4" stroke-width="1.2"/>
+<text x="670.5" y="763" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#243b50" text-anchor="middle">Interview</text>
+<path d="M730 758 L742 758" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="744" y="738" width="117" height="41" rx="7" fill="#ffffff" stroke="#c6d6e4" stroke-width="1.2"/>
+<text x="802.5" y="763" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#243b50" text-anchor="middle">Feedback</text>
+<path d="M862 758 L874 758" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="876" y="738" width="117" height="41" rx="7" fill="#ffffff" stroke="#c6d6e4" stroke-width="1.2"/>
+<text x="934.5" y="763" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#243b50" text-anchor="middle">Offer</text>
+<path d="M994 758 L1006 758" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="1008" y="738" width="117" height="41" rx="7" fill="#ffffff" stroke="#c6d6e4" stroke-width="1.2"/>
+<text x="1066.5" y="763" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#243b50" text-anchor="middle">Joining</text>
+<path d="M1126 758 L1138 758" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="1140" y="738" width="117" height="41" rx="7" fill="#ffffff" stroke="#c6d6e4" stroke-width="1.2"/>
+<text x="1198.5" y="763" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#243b50" text-anchor="middle">Placement</text>
+<path d="M1258 758 L1270 758" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="1272" y="738" width="117" height="41" rx="7" fill="#ffffff" stroke="#c6d6e4" stroke-width="1.2"/>
+<text x="1330.5" y="763" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#243b50" text-anchor="middle">Retention</text>
+<rect x="1438" y="118" width="332" height="680" rx="11" fill="#ffffff" stroke="#c8d6e0" stroke-width="1.2"/>
+<path d="M1449 118 H1759 Q1770 118 1770 129 V155 H1438 V129 Q1438 118 1449 118Z" fill="#183657"/>
+<text x="1452" y="143" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">BUSINESS &amp; MANAGEMENT</text>
+<rect x="1452" y="169" width="304" height="89" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="1453" y="170" width="4" height="87" rx="2" fill="#2868a0" stroke="#2868a0" stroke-width="0"/>
+<text x="1465" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">EspoCRM · Client relationships</text>
+<text x="1465" y="211" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Company and contact records · pipeline</text>
+<text x="1465" y="229" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">· client history</text>
+<rect x="1452" y="269" width="304" height="104" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="1453" y="270" width="4" height="102" rx="2" fill="#388461" stroke="#388461" stroke-width="0"/>
+<text x="1465" y="290" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">ERPNext · Commercial &amp; finance</text>
+<text x="1465" y="311" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Contracts · multi-currency invoices ·</text>
+<text x="1465" y="329" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">receivables · payment reminders</text>
+<rect x="1452" y="384" width="304" height="80" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="1453" y="385" width="4" height="78" rx="2" fill="#388461" stroke="#388461" stroke-width="0"/>
+<text x="1465" y="405" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Frappe HR · Internal workforce</text>
+<text x="1465" y="426" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Staff records · team administration</text>
+<rect x="1452" y="475" width="304" height="101" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="1453" y="476" width="4" height="99" rx="2" fill="#7455a4" stroke="#7455a4" stroke-width="0"/>
+<text x="1465" y="496" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Metabase · Management</text>
+<text x="1465" y="514" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">insights</text>
+<text x="1465" y="535" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Daily intelligence · conversion ·</text>
+<text x="1465" y="553" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">placement · acquisition cost ·</text>
+<text x="1465" y="571" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">productivity</text>
+<rect x="1452" y="587" width="304" height="99" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="1453" y="588" width="4" height="97" rx="2" fill="#2868a0" stroke="#2868a0" stroke-width="0"/>
+<text x="1465" y="608" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Service lines</text>
+<text x="1465" y="629" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Permanent · executive search · contract</text>
+<text x="1465" y="646" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">staffing · RPO · campus · international</text>
+<rect x="1452" y="697" width="304" height="86" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="1453" y="698" width="4" height="84" rx="2" fill="#167a80" stroke="#167a80" stroke-width="0"/>
+<text x="1465" y="718" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Continuous development</text>
+<text x="1465" y="739" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Retention, repeat clients, refreshed talent</text>
+<text x="1465" y="756" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">and new market signals</text>
+<path d="M1420 746 H1438" fill="none" stroke="#388461" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1446 740 H1430 V495 H1420" fill="none" stroke="#167a80" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" stroke-dasharray="5 5"/>
+<rect x="30" y="818" width="1740" height="177" rx="11" fill="#ffffff" stroke="#c8d6e0" stroke-width="1.2"/>
+<path d="M41 818 H1759 Q1770 818 1770 829 V855 H30 V829 Q30 818 41 818Z" fill="#183657"/>
+<text x="44" y="843" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">SHARED DATA, AI, SECURITY &amp; OPERATIONS</text>
+<rect x="44" y="869" width="414" height="99" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="45" y="870" width="4" height="97" rx="2" fill="#2868a0" stroke="#2868a0" stroke-width="0"/>
+<text x="57" y="890" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Authoritative records &amp; data</text>
+<text x="57" y="911" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">PostgreSQL · MariaDB · pgvector · CRM / ATS / ERP / HR</text>
+<text x="57" y="929" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">ownership · n8n metadata only</text>
+<rect x="474" y="869" width="414" height="99" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="475" y="870" width="4" height="97" rx="2" fill="#7455a4" stroke="#7455a4" stroke-width="0"/>
+<text x="487" y="890" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Documents &amp; local AI</text>
+<text x="487" y="911" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Nextcloud · Apache Tika · Ollama · manual model</text>
+<text x="487" y="929" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">selection · model licensing · prompt-injection</text>
+<text x="487" y="947" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">protection</text>
+<rect x="904" y="869" width="414" height="99" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="905" y="870" width="4" height="97" rx="2" fill="#a46c19" stroke="#a46c19" stroke-width="0"/>
+<text x="917" y="890" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Identity, privacy &amp; security</text>
+<text x="917" y="911" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Keycloak · OpenBao · TLS · least privilege · network</text>
+<text x="917" y="929" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">segmentation · controlled egress · data rights and</text>
+<text x="917" y="947" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">retention</text>
+<rect x="1334" y="869" width="422" height="99" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="1335" y="870" width="4" height="97" rx="2" fill="#167a80" stroke="#167a80" stroke-width="0"/>
+<text x="1347" y="890" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Monitoring &amp; operational resilience</text>
+<text x="1347" y="911" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">Prometheus · Grafana · audit trails · incident response ·</text>
+<text x="1347" y="929" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53697b" text-anchor="start">emergency stop · SBOM · pinned releases · rollback</text>
+<text x="44" y="987" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#53697b" text-anchor="start">No autonomous rejection · no unauthorised scraping or communications · no live processing before approval · no production personal data in GitHub</text>
+<rect x="30" y="1011" width="1740" height="134" rx="11" fill="#ffffff" stroke="#c8d6e0" stroke-width="1.2"/>
+<path d="M41 1011 H1759 Q1770 1011 1770 1022 V1048 H30 V1022 Q30 1011 41 1011Z" fill="#183657"/>
+<text x="44" y="1036" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">INDEPENDENT HELLO WORKS APPLIANCE — LOOM + DEBIAN</text>
+<rect x="44" y="1058" width="341" height="73" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="45" y="1059" width="4" height="71" rx="2" fill="#2868a0" stroke="#2868a0" stroke-width="0"/>
+<text x="57" y="1079" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Dedicated HWC ISO</text>
+<text x="57" y="1100" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Docker / Compose · loom_ reuse · daia_</text>
+<text x="57" y="1117" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">compatibility · hwc_ business code</text>
+<rect x="399" y="1058" width="265" height="73" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="400" y="1059" width="4" height="71" rx="2" fill="#167a80" stroke="#167a80" stroke-width="0"/>
+<text x="412" y="1079" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">OS · RAID 1</text>
+<text x="412" y="1100" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">2 × 500 GB · disposable OS</text>
+<rect x="678" y="1058" width="265" height="73" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="679" y="1059" width="4" height="71" rx="2" fill="#167a80" stroke="#167a80" stroke-width="0"/>
+<text x="691" y="1079" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Data · RAID 1</text>
+<text x="691" y="1100" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">2 × 1 TB · persistent records &amp;</text>
+<text x="691" y="1117" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">config</text>
+<rect x="957" y="1058" width="365" height="73" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="958" y="1059" width="4" height="71" rx="2" fill="#388461" stroke="#388461" stroke-width="0"/>
+<text x="970" y="1079" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Independent NAS / SAN backup</text>
+<text x="970" y="1100" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Encrypted, versioned · offline/off-site copy · Restic /</text>
+<text x="970" y="1117" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">Borg candidate</text>
+<rect x="1336" y="1058" width="420" height="73" rx="7" fill="#f6f9fd" stroke="#c8d6e0" stroke-width="1.2"/>
+<rect x="1337" y="1059" width="4" height="71" rx="2" fill="#388461" stroke="#388461" stroke-width="0"/>
+<text x="1349" y="1079" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#243b50" text-anchor="start">Hardware &amp; recovery</text>
+<text x="1349" y="1100" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">GParted · mdadm · SMART · UPS · PostgreSQL PITR · tested</text>
+<text x="1349" y="1117" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53697b" text-anchor="start">restoration</text>
+<path d="M943 1094 L956 1094" fill="none" stroke="#388461" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="30" y="1160" width="1740" height="77" rx="10" fill="#ffffff" stroke="#c8d6e0" stroke-width="1.2"/>
+<text x="44" y="1181" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#183657" text-anchor="start">ENGINEERING &amp; RELEASE</text>
+<rect x="44" y="1190" width="266" height="35" rx="5" fill="#eef3f8" stroke="none" stroke-width="0"/>
+<text x="52" y="1205" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#183657" text-anchor="start">Pragna laptop</text>
+<text x="52" y="1218" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#53697b" text-anchor="start">Synthetic R&amp;D</text>
+<path d="M311 1207 L328 1207" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="330" y="1190" width="266" height="35" rx="5" fill="#eef3f8" stroke="none" stroke-width="0"/>
+<text x="338" y="1205" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#183657" text-anchor="start">Loom desktop</text>
+<text x="338" y="1218" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#53697b" text-anchor="start">Guarded implementation</text>
+<path d="M597 1207 L614 1207" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="616" y="1190" width="266" height="35" rx="5" fill="#eef3f8" stroke="none" stroke-width="0"/>
+<text x="624" y="1205" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#183657" text-anchor="start">GitHub</text>
+<text x="624" y="1218" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#53697b" text-anchor="start">Versioned, secret-free source</text>
+<path d="M883 1207 L900 1207" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="902" y="1190" width="266" height="35" rx="5" fill="#eef3f8" stroke="none" stroke-width="0"/>
+<text x="910" y="1205" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#183657" text-anchor="start">Dedicated HWC ISO</text>
+<text x="910" y="1218" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#53697b" text-anchor="start">Physical install &amp; recovery</text>
+<path d="M1169 1207 L1186 1207" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="1188" y="1190" width="266" height="35" rx="5" fill="#eef3f8" stroke="none" stroke-width="0"/>
+<text x="1196" y="1205" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#183657" text-anchor="start">Acceptance gates</text>
+<text x="1196" y="1218" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#53697b" text-anchor="start">Security · licence · policy</text>
+<path d="M1455 1207 L1472 1207" fill="none" stroke="#2868a0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="1474" y="1190" width="266" height="35" rx="5" fill="#eef3f8" stroke="none" stroke-width="0"/>
+<text x="1482" y="1205" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#183657" text-anchor="start">Restricted pilot</text>
+<text x="1482" y="1218" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#53697b" text-anchor="start">Explicit approval only</text>
+<text x="1770" y="1248" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#53697b" text-anchor="end">Proposed technologies; exact versions, free-edition capabilities, licences and deployment eligibility remain subject to verification.</text>
+</svg>
