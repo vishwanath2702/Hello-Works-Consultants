@@ -2,10 +2,11 @@
 
 - [x] HW-0001: Private repository initialisation.
 - [x] HW-0002: Project charter and governance.
-- [ ] HW-0003: Business requirements specification.
-- [ ] HW-0004: Global compliance architecture.
+- [x] HW-0003: Business requirements specification.
+- [x] HW-0004: Global compliance architecture.
 - [ ] HW-0005: Software and licensing assessment.
-- [ ] HW-0006: System architecture.
+  - Provisional stack documented; upstream licence verification pending.
+- [x] HW-0006: System architecture.
 - [ ] HW-0007: n8n infrastructure.
 - [ ] HW-0008: Compliance engine.
 - [ ] HW-0009: Client discovery engine.

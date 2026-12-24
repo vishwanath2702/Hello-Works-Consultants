@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.1",
+  "environment": "development",
+  "default_decision": "DENY",
+  "policy_failure_decision": "DENY",
+  "jurisdictions": [],
+  "platforms": [],
+  "approved_sources": [],
+  "live_personal_data": false,
+  "external_communications": false,
+  "production_enabled": false
+}

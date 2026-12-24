@@ -34,6 +34,10 @@ across Indian and international markets.
 - [Project charter](docs/PROJECT-CHARTER.md)
 - [Development governance](docs/GOVERNANCE.md)
 - [Development roadmap](docs/ROADMAP.md)
+- [Business requirements](docs/BUSINESS-REQUIREMENTS.md)
+- [Global compliance architecture](docs/GLOBAL-COMPLIANCE-ARCHITECTURE.md)
+- [Software stack](docs/SOFTWARE-STACK.md)
+- [System architecture](docs/SYSTEM-ARCHITECTURE.md)
 
 ## Status
 
