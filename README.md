@@ -47,7 +47,6 @@ The proposed technology stack includes:
 Component selections remain subject to technical,
 security and licensing verification.
 
-
 ## Proposed end-to-end workflow
 
 The following architecture covers the complete consultancy lifecycle, from
@@ -57,59 +56,9 @@ design, not a statement of production readiness.
 
 ### Business operations
 
-```mermaid
-flowchart TD
-    USERS["Employers · Candidates · Recruiters · Management"]
-    ACCESS["Secure portals and communications<br/>Caddy · Keycloak · MFA · roles · email · calendar"]
-    ORCH["n8n · Event-driven workflow orchestration"]
-    POLICY["Mandatory compliance and human approval<br/>All protected actions pass through enforcement gateways"]
-    USERS --> ACCESS --> ORCH
-    POLICY -.-> ORCH
+[![Hello Works Consultants — proposed enterprise architecture](docs/hello-works-architecture.svg)](docs/hello-works-architecture.svg)
 
-    subgraph CLIENTS["Client acquisition · India and international"]
-      direction TB
-      M["Market intelligence<br/>Hiring signals · expansion · tenders · empanelment"]
-      C["Approved company research and qualification<br/>Source provenance · deduplication · permitted contact routes"]
-      CRM["EspoCRM · Business development<br/>Approved outreach · meetings · proposals · partnerships"]
-      DEMAND["Agreements and job requirement intake"]
-      M --> C --> CRM --> DEMAND
-    end
-
-    subgraph TALENT["Candidate acquisition · India and international"]
-      direction TB
-      S["Talent discovery<br/>Registration · referrals · campuses · authorised platforms"]
-      ONBOARD["Privacy notices and lawful processing<br/>Resume upload · malware check · Tika extraction"]
-      POOL["Protected talent pool<br/>Skills · experience · availability · resume versions"]
-      T2C["Talent-driven business opportunities"]
-      S --> ONBOARD --> POOL --> T2C
-    end
-
-    ORCH --> M
-    ORCH --> S
-    DEMAND --> MATCH
-    T2C --> MATCH
-    MATCH["Two-way AI-assisted matching<br/>Ollama · pgvector · job-related explanations"]
-    MATCH --> HUMAN["Recruiter review<br/>Suitability · bias checks · authorised candidate disclosure"]
-    HUMAN --> ATS["Dedicated ATS · Selection pending<br/>Shortlist · submit · interview · feedback · offer"]
-    ATS --> JOIN["Joining · placement · retention follow-up"]
-    JOIN --> ERP["ERPNext · Commercial and financial records<br/>Agreements · multi-currency invoices · receivables"]
-    JOIN --> HR["Frappe HR · Internal workforce management"]
-    ERP --> REPORT["Management reporting · Metabase<br/>Conversion · costs · productivity · placement analytics"]
-    HR --> REPORT
-    REPORT -. "Repeat business and process improvement" .-> CRM
-    JOIN -. "Refresh candidate availability" .-> POOL
-
-    classDef demand fill:#e2efff,stroke:#5a83b6,color:#162f51
-    classDef talent fill:#e4f5eb,stroke:#5d9b7b,color:#183b2c
-    classDef governance fill:#fff0d9,stroke:#b68a45,color:#4d3718
-    classDef core fill:#eee7fc,stroke:#9b83c5,color:#362451
-    classDef business fill:#e8edf4,stroke:#8191a6,color:#253349
-    class M,C,CRM,DEMAND demand
-    class S,ONBOARD,POOL,T2C talent
-    class POLICY,HUMAN governance
-    class ORCH,MATCH,ATS,JOIN core
-    class USERS,ACCESS,ERP,HR,REPORT business
-```
+*Select the diagram to view the full-size, scalable architecture.*
 
 Service lines: permanent placement, executive search, contract staffing,
 recruitment process outsourcing, campus and international recruitment.
@@ -117,42 +66,6 @@ Temporary staffing and payroll outsourcing require additional design and
 jurisdiction-specific review.
 
 ### Compliance, data and operational controls
-
-```mermaid
-flowchart TD
-    SOURCES["Approved sources and external platforms<br/>APIs · permitted access · terms · rate limits"]
-    JUR["Jurisdiction register<br/>Privacy · employment · licensing · retention · transfers"]
-    PLATFORM["Platform and source policy register<br/>Approval evidence · version · expiry"]
-    REQ["Protected operation requested by n8n or a service"]
-    CONTEXT["Validate actor, purpose, data, source, destination,<br/>lawful basis, consent, permissions and applicable policy"]
-    OPA{"Open Policy Agent<br/>Policy decision"}
-    REVIEW["Human review and approval"]
-    BLOCK["Block · audit · escalate"]
-    GATE["Enforcement gateways<br/>Scoped credentials · controlled egress"]
-    EXEC["Execute authorised action"]
-    AUDIT["Record outcome and policy version<br/>Actor · timestamp · correlation ID"]
-    RECORDS["Update authoritative record"]
-    MONITOR["Monitor regulatory and platform changes<br/>Suspend affected operations until approved"]
-
-    SOURCES --> PLATFORM
-    JUR --> OPA
-    PLATFORM --> OPA
-    REQ --> CONTEXT --> OPA
-    OPA -->|ALLOW| GATE --> EXEC --> AUDIT --> RECORDS
-    OPA -->|REVIEW REQUIRED| REVIEW --> CONTEXT
-    OPA -->|DENY or unavailable| BLOCK --> AUDIT
-    MONITOR -.-> JUR
-    MONITOR -.-> PLATFORM
-
-    classDef gov fill:#fff0d9,stroke:#b68a45,color:#4d3718
-    classDef allow fill:#e4f5eb,stroke:#5d9b7b,color:#183b2c
-    classDef deny fill:#fce4e4,stroke:#bd7474,color:#512525
-    classDef core fill:#e8edf4,stroke:#8191a6,color:#253349
-    class SOURCES,JUR,PLATFORM,OPA,REVIEW,MONITOR gov
-    class GATE,EXEC,RECORDS allow
-    class BLOCK deny
-    class REQ,CONTEXT,AUDIT core
-```
 
 | Shared control plane | Proposed services and safeguards |
 |---|---|
@@ -173,61 +86,11 @@ and no external AI processing without separate approval.
 
 ### Appliance infrastructure and disaster recovery
 
-```mermaid
-flowchart TD
-    HWC["Hello Works · Dedicated installation ISO"]
-    LOOM["Loom reusable appliance platform · Debian Linux"]
-    RUNTIME["Isolated business services<br/>Docker Engine and Compose"]
-    OS["OS storage · RAID 1<br/>2 × 500 GB disks · replaceable OS"]
-    DATA["Business data · RAID 1<br/>2 × 1 TB disks · persistent records and configuration"]
-    BACKUP["Independent NAS or SAN<br/>Encrypted, versioned backups"]
-    COPY["Additional offline or off-site backup"]
-    RECOVER["Verified restore and disaster recovery<br/>Database point-in-time recovery · configuration restore"]
-    ADMIN["GParted · mdadm · SMART · UPS<br/>Hardware monitoring and graceful shutdown"]
-
-    HWC --> LOOM --> RUNTIME
-    RUNTIME --> OS
-    RUNTIME --> DATA
-    DATA --> BACKUP --> COPY
-    BACKUP --> RECOVER
-    COPY --> RECOVER
-    RECOVER -. "Restore after OS replacement" .-> DATA
-    ADMIN -.-> OS
-    ADMIN -.-> DATA
-
-    classDef platform fill:#eee7fc,stroke:#9b83c5,color:#362451
-    classDef storage fill:#e2efff,stroke:#5a83b6,color:#162f51
-    classDef recovery fill:#e4f5eb,stroke:#5d9b7b,color:#183b2c
-    class HWC,LOOM,RUNTIME platform
-    class OS,DATA,ADMIN storage
-    class BACKUP,COPY,RECOVER recovery
-```
-
 RAID provides disk redundancy, not an independent backup. The operating
 system must be disposable while business data and configuration remain
 recoverable. Restic or BorgBackup are provisional backup candidates.
 
 ### Engineering and release pipeline
-
-```mermaid
-flowchart TD
-    LAB["Pragna laptop<br/>Synthetic R&D and integration tests"]
-    LOOM["Loom development desktop<br/>Guarded implementation and regression tests"]
-    GIT["Hello Works GitHub repository<br/>Versioned source · no production data or secrets"]
-    ISO["Dedicated Hello Works ISO<br/>Physical install and recovery verification"]
-    GATE{"Acceptance gates<br/>Licences · compliance · security · recovery"}
-    PILOT["Explicit approval · restricted production pilot"]
-    LAB --> LOOM --> GIT --> ISO --> GATE
-    GATE -->|Pass and approved| PILOT
-    GATE -->|Rework required| LAB
-
-    classDef stage fill:#e8edf4,stroke:#8191a6,color:#253349
-    classDef review fill:#fff0d9,stroke:#b68a45,color:#4d3718
-    classDef release fill:#e4f5eb,stroke:#5d9b7b,color:#183b2c
-    class LAB,LOOM,GIT,ISO stage
-    class GATE review
-    class PILOT release
-```
 
 Pragna is an R&D environment only, not a production dependency. Use
 `loom_` for shared components, preserve existing `daia_` compatibility,
@@ -235,7 +98,6 @@ and use `hwc_` for Hello Works-specific functionality. All components,
 including free-edition capabilities, require release, licensing, security
 and redistribution verification. Live operations remain disabled until
 the relevant approval and acceptance gates pass.
-
 
 ## Appliance engineering
 
