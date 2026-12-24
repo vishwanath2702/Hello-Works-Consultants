@@ -12,7 +12,8 @@ Date: 24 December 2026
 - Least privilege and network isolation.
 - Reproducible infrastructure.
 - Recoverable business data.
-- No Loom or Pragna dependency.
+- Version-controlled Loom platform reuse.
+- No Pragna runtime dependency.
 
 ## 2. Architecture layers
 

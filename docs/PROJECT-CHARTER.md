@@ -53,5 +53,7 @@ security and licensing assessment.
 
 ## Independence
 
-This project is independent of Loom and Pragna.
+Hello Works has an independent application repository
+and appliance ISO, built using approved Loom components.
+Pragna is not a production runtime dependency.
 Development hardware is not a production dependency.

@@ -26,7 +26,8 @@ across Indian and international markets.
 - Prefer open-source components.
 - Review all third-party software licences.
 - No unauthorised scraping or platform circumvention.
-- No dependency on Loom or Pragna.
+- Reuse version-controlled Loom platform components.
+- No runtime dependency on Pragna.
 - GitHub is the development source of truth.
 
 ## Documentation
@@ -38,6 +39,8 @@ across Indian and international markets.
 - [Global compliance architecture](docs/GLOBAL-COMPLIANCE-ARCHITECTURE.md)
 - [Software stack](docs/SOFTWARE-STACK.md)
 - [System architecture](docs/SYSTEM-ARCHITECTURE.md)
+
+- [Appliance requirements](docs/APPLIANCE-REQUIREMENTS.md)
 
 ## Status
 

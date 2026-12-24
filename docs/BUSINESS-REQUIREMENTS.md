@@ -156,7 +156,8 @@ No unauthorised scraping or unsolicited campaigns.
 No automatic hiring or rejection decisions.
 No production data during development.
 No mandatory commercial data subscriptions.
-No dependency on Loom or Pragna.
+Reuse approved Loom platform components.
+No runtime dependency on Pragna.
 
 ## 11. Outstanding business decisions
 
