@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials/
+secrets/
+
+# Business and personal data
+data/
+uploads/
+resumes/
+exports/
+backups/
+logs/
+*.sqlite
+*.sqlite3
+*.db
+
+# Development
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+build/
