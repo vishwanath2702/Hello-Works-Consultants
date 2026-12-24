@@ -2,7 +2,8 @@
 
 ## Repository
 
-Private GitHub repository.
+Public GitHub repository.
+Repository content must be suitable for public disclosure.
 Default branch: main.
 
 ## Development workflow
